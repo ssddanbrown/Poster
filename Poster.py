@@ -1,9 +1,6 @@
 import sublime, sublime_plugin
 import sys 
 import os
-
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "lib"))
-
 import requests
 
 class PosterCommand(sublime_plugin.TextCommand):
@@ -24,7 +21,7 @@ class PosterCommand(sublime_plugin.TextCommand):
 			sublime.error_message('Poster: No URL set, Add a "poster_url" item to your settings with the URL you want to post to.')
 			return
 
-		# Create inital data to send
+		# Create initial data to send
 		postData = {
 			content_key : view_text
 		}

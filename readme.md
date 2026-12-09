@@ -42,4 +42,4 @@ If you find any issues or would like a new feature feel free to add a github iss
 
 ### Attribution
 
-This plugin uses the [Requests](http://docs.python-requests.org/) HTTP library.
+This plugin relies on the [Requests](http://docs.python-requests.org/) HTTP library, which is loaded via package control.
